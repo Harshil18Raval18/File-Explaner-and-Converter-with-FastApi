@@ -1,0 +1,14 @@
+# Ignore the secret key file
+.env
+
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore virtual environments (if you have them)
+vnev/
+.venv/
+env/
+
+# Ignore OS files
+.DS_Store
